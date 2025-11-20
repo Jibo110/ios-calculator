@@ -1,0 +1,85 @@
+/* Body and container */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    margin: 0;
+}
+
+.cal-container {
+    width: 320px;
+    background-color: #000;
+    padding: 20px;
+    border-radius: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.calculator input[type="text"] {
+    width: 100%;
+    height: 80px;
+    text-align: right;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    pointer-events: none;
+}
+
+/* Buttons */
+.cal-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    font-size: 1.8rem;
+    border-radius: 50%;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s;
+    height: 70px;
+    width: 70px;
+}
+
+.cal-buttons:hover {
+    transform: scale(1.1);
+}
+
+/* Button colors */
+.number {
+    background-color: #333;
+    color: #fff;
+}
+
+.operator {
+    background-color: #ff9500;
+    color: #fff;
+}
+
+.clear {
+    background-color: #a5a5a5;
+    color: #000;
+}
+
+.equal {
+    background-color: #ff9500;
+    color: #fff;
+}
+
+/* Rows */
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Wide zero button */
+.col-0 {
+    flex: 2;
+    width: 150px;
+    border-radius: 35px;
+}
